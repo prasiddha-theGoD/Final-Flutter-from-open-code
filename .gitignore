@@ -1,0 +1,44 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.dart_tool
+*.iml
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Generated
+**/*.g.dart
+**/*.freezed.dart
+**/*.gr.dart
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
