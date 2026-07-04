@@ -48,7 +48,7 @@ class _ListsScreenState extends ConsumerState<ListsScreen> {
                         children: [
                           Icon(Icons.list_alt_rounded,
                               size: 64,
-                              color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+                              color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
                           const SizedBox(height: 16),
                           Text('No lists yet',
                               style: Theme.of(context).textTheme.titleLarge),
@@ -158,7 +158,7 @@ class _ListCard extends StatelessWidget {
           width: 48,
           height: 48,
           decoration: BoxDecoration(
-            color: AppColors.primary.withValues(alpha: 0.1),
+            color: AppColors.primary.withOpacity( 0.1),
             borderRadius: BorderRadius.circular(8),
           ),
           child: Icon(

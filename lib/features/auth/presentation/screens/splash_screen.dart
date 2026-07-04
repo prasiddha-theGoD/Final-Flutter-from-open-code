@@ -73,7 +73,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                   Container(
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.1),
+                      color: Colors.white.withOpacity( 0.1),
                       shape: BoxShape.circle,
                     ),
                     child: const Icon(
@@ -97,7 +97,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                     'Your Personal Film Journey',
                     style: TextStyle(
                       fontSize: 16,
-                      color: Colors.white.withValues(alpha: 0.8),
+                      color: Colors.white.withOpacity( 0.8),
                     ),
                   ),
                   const SizedBox(height: 48),

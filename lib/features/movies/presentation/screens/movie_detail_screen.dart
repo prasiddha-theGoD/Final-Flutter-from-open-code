@@ -63,7 +63,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
                 CachedNetworkImage(
                   imageUrl: backdropUrl,
                   fit: BoxFit.cover,
-                  color: Colors.black.withValues(alpha: 0.4),
+                  color: Colors.black.withOpacity( 0.4),
                   colorBlendMode: BlendMode.darken,
                 ),
                 Positioned(
@@ -102,7 +102,7 @@ class _MovieDetailScreenState extends ConsumerState<MovieDetailScreen> {
                                 movie.releaseDate!.substring(0, 4),
                                 style: TextStyle(
                                   fontSize: 14,
-                                  color: Colors.white.withValues(alpha: 0.8),
+                                  color: Colors.white.withOpacity( 0.8),
                                 ),
                               ),
                             ],
@@ -310,7 +310,7 @@ class _ActionChip extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
         decoration: BoxDecoration(
           color: isActive
-              ? AppColors.primary.withValues(alpha: 0.2)
+              ? AppColors.primary.withOpacity( 0.2)
               : AppColors.surfaceVariant,
           borderRadius: BorderRadius.circular(8),
           border: Border.all(

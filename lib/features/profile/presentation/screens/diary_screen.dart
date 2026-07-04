@@ -16,7 +16,7 @@ class DiaryScreen extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Icon(Icons.calendar_month_rounded,
-                size: 64, color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+                size: 64, color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
             const SizedBox(height: 16),
             Text('Film Diary',
                 style: Theme.of(context).textTheme.titleLarge),

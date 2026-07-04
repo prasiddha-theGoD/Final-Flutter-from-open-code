@@ -83,7 +83,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Icons.search_rounded, size: 64, color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+            Icon(Icons.search_rounded, size: 64, color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
             const SizedBox(height: 16),
             Text(
               'Search for your favorite movies',
@@ -101,7 +101,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Icons.movie_off_rounded, size: 64, color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+            Icon(Icons.movie_off_rounded, size: 64, color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
             const SizedBox(height: 16),
             Text(
               'No movies found for "${state.query}"',

@@ -164,7 +164,7 @@ class _UsersTab extends StatelessWidget {
           margin: const EdgeInsets.only(bottom: 8),
           child: ListTile(
             leading: CircleAvatar(
-              backgroundColor: AppColors.primary.withValues(alpha: 0.1),
+              backgroundColor: AppColors.primary.withOpacity( 0.1),
               child: Text(user.username[0].toUpperCase()),
             ),
             title: Text(user.username),
@@ -237,7 +237,7 @@ class _FlaggedTab extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Icon(Icons.flag_outlined,
-                size: 64, color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+                size: 64, color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
             const SizedBox(height: 16),
             Text('No flagged reviews',
                 style: Theme.of(context).textTheme.titleMedium),

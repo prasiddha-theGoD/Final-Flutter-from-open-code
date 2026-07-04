@@ -70,7 +70,7 @@ class _ListDetailScreenState extends ConsumerState<ListDetailScreen> {
                                 children: [
                                   Icon(Icons.movie_off_rounded,
                                       size: 64,
-                                      color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+                                      color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
                                   const SizedBox(height: 16),
                                   Text('No movies in this list',
                                       style: Theme.of(context).textTheme.titleMedium),

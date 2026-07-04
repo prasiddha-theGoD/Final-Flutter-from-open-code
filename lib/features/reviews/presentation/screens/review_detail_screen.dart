@@ -115,7 +115,7 @@ class _ReviewDetailScreenState extends ConsumerState<ReviewDetailScreen> {
                     padding: const EdgeInsets.all(12),
                     margin: const EdgeInsets.only(bottom: 12),
                     decoration: BoxDecoration(
-                      color: AppColors.tertiary.withValues(alpha: 0.1),
+                      color: AppColors.tertiary.withOpacity( 0.1),
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: const Row(
@@ -216,7 +216,7 @@ class _ReviewDetailScreenState extends ConsumerState<ReviewDetailScreen> {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
           decoration: BoxDecoration(
             color: AppColors.surface,
-            border: Border(top: BorderSide(color: AppColors.outline.withValues(alpha: 0.5))),
+            border: Border(top: BorderSide(color: AppColors.outline.withOpacity( 0.5))),
           ),
           child: Row(
             children: [

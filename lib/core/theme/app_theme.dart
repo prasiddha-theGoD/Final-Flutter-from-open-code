@@ -35,7 +35,7 @@ class AppTheme {
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: AppColors.surface,
-        indicatorColor: AppColors.primary.withValues(alpha: 0.2),
+        indicatorColor: AppColors.primary.withOpacity( 0.2),
         labelTextStyle: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {
             return const TextStyle(
@@ -126,7 +126,7 @@ class AppTheme {
       ),
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.surfaceVariant,
-        selectedColor: AppColors.primary.withValues(alpha: 0.2),
+        selectedColor: AppColors.primary.withOpacity( 0.2),
         labelStyle: const TextStyle(color: AppColors.onSurface),
         secondaryLabelStyle: const TextStyle(color: AppColors.primary),
         side: const BorderSide(color: AppColors.outline),
@@ -167,7 +167,7 @@ class AppTheme {
         }),
         trackColor: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {
-            return AppColors.primary.withValues(alpha: 0.3);
+            return AppColors.primary.withOpacity( 0.3);
           }
           return AppColors.outline;
         }),
@@ -176,7 +176,7 @@ class AppTheme {
         activeTrackColor: AppColors.primary,
         inactiveTrackColor: AppColors.outline,
         thumbColor: AppColors.primary,
-        overlayColor: AppColors.primary.withValues(alpha: 0.12),
+        overlayColor: AppColors.primary.withOpacity( 0.12),
       ),
       tabBarTheme: const TabBarTheme(
         labelColor: AppColors.primary,
@@ -232,7 +232,7 @@ class AppTheme {
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: AppColors.surfaceLight,
-        indicatorColor: AppColors.primary.withValues(alpha: 0.1),
+        indicatorColor: AppColors.primary.withOpacity( 0.1),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
@@ -264,7 +264,7 @@ class AppTheme {
       ),
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.surfaceVariantLight,
-        selectedColor: AppColors.primary.withValues(alpha: 0.1),
+        selectedColor: AppColors.primary.withOpacity( 0.1),
         labelStyle: const TextStyle(color: AppColors.onSurfaceLight),
         side: const BorderSide(color: AppColors.outlineVariantLight),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),

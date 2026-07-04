@@ -34,7 +34,7 @@ class PromoBanner extends StatelessWidget {
                 Text(
                   'Unlock exclusive features & insights',
                   style: TextStyle(
-                    color: Colors.white.withValues(alpha: 0.9),
+                    color: Colors.white.withOpacity( 0.9),
                     fontSize: 13,
                   ),
                 ),
@@ -42,7 +42,7 @@ class PromoBanner extends StatelessWidget {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                   decoration: BoxDecoration(
-                    color: Colors.white.withValues(alpha: 0.2),
+                    color: Colors.white.withOpacity( 0.2),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: const Text(

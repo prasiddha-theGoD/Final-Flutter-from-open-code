@@ -51,7 +51,7 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
                   children: [
                     Icon(Icons.rss_feed_rounded,
                         size: 64,
-                        color: AppColors.onSurfaceVariant.withValues(alpha: 0.5)),
+                        color: AppColors.onSurfaceVariant.withOpacity( 0.5)),
                     const SizedBox(height: 16),
                     Text('No activity yet',
                         style: Theme.of(context).textTheme.titleLarge),

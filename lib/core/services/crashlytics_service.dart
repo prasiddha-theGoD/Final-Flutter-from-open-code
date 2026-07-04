@@ -1,22 +1,34 @@
+import 'dart:ui' show PlatformDispatcher;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:firebase_crashlytics/firebase_crashlytics.dart';
+import 'package:flutter/foundation.dart';
+import 'dart:developer' as developer;
 
 final crashlyticsServiceProvider = Provider<CrashlyticsService>((ref) {
   return CrashlyticsService();
 });
 
 class CrashlyticsService {
-  final FirebaseCrashlytics _crashlytics = FirebaseCrashlytics.instance;
-
   Future<void> init() async {
-    FlutterError.onError = (errorDetails) {
-      _crashlytics.recordFlutterFatalException(errorDetails);
-    };
+    if (!kDebugMode) {
+      FlutterError.onError = (errorDetails) {
+        developer.log(
+          'Crash: ${errorDetails.exception}',
+          name: 'Crashlytics',
+          error: errorDetails.exception,
+          stackTrace: errorDetails.stack,
+        );
+      };
 
-    PlatformDispatcher.instance.onError = (error, stack) {
-      _crashlytics.recordError(error, stack, fatal: true);
-      return true;
-    };
+      PlatformDispatcher.instance.onError = (error, stack) {
+        developer.log(
+          'Fatal: $error',
+          name: 'Crashlytics',
+          error: error,
+          stackTrace: stack,
+        );
+        return true;
+      };
+    }
   }
 
   Future<void> recordError(
@@ -24,18 +36,23 @@ class CrashlyticsService {
     StackTrace stackTrace, {
     bool fatal = false,
   }) async {
-    await _crashlytics.recordError(error, stackTrace, fatal: fatal);
+    developer.log(
+      'Error: $error (fatal: $fatal)',
+      name: 'Crashlytics',
+      error: error,
+      stackTrace: stackTrace,
+    );
   }
 
   Future<void> log(String message) async {
-    await _crashlytics.log(message);
+    developer.log(message, name: 'Crashlytics');
   }
 
   Future<void> setUserIdentifier(String userId) async {
-    await _crashlytics.setUserIdentifier(userId);
+    developer.log('User: $userId', name: 'Crashlytics');
   }
 
   Future<void> setCustomKey(String key, String value) async {
-    await _crashlytics.setCustomKey(key, value);
+    developer.log('Key: $key = $value', name: 'Crashlytics');
   }
 }

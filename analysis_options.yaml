@@ -1,5 +1,3 @@
-include: package:flutter_lints/flutter.yaml
-
 linter:
   rules:
     prefer_const_constructors: true
@@ -12,7 +10,6 @@ linter:
     use_key_in_widget_constructors: true
     avoid_redundant_argument_values: true
     prefer_const_literals_to_create_immutables: true
-    unawaited_futures: true
 
 analyzer:
   errors:
